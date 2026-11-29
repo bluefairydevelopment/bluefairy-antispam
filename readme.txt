@@ -42,7 +42,7 @@ Logged-in users are never challenged — no friction for your actual customers.
 * [BlueFairy AntiSpam 1.2.3 features guide (PDF)](https://wordpress.bluefairydevelopment.com/wp-content/uploads/plugins/AntiSpamFeaturesGuide-1.2.3.pdf)
 * [BlueFairy AntiSpam 1.2.3 test report](https://wordpress.bluefairydevelopment.com/bluefairy-antispam-test-1-2-3-2026-11-13/)
 
-Tested with WordPress 7.1 and WooCommerce on 2026-11-13: installed alone on a clean site with no other plugins, then run end to end in a real browser.
+Tested with WordPress 7.1 on 2026-11-13: run end to end in a real browser on a clean WordPress 7.1 site with WooCommerce, Plugin Check and the Twenty Twenty-Five theme.
 
 == Installation ==
 
