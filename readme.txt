@@ -37,6 +37,13 @@ No configuration required to get started. Activate and it works. The honeypot an
 
 Logged-in users are never challenged — no friction for your actual customers.
 
+= Documentation and testing =
+
+* [BlueFairy AntiSpam 1.2.3 features guide (PDF)](https://wordpress.bluefairydevelopment.com/wp-content/uploads/plugins/AntiSpamFeaturesGuide-1.2.3.pdf)
+* [BlueFairy AntiSpam 1.2.3 test report](https://wordpress.bluefairydevelopment.com/bluefairy-antispam-test-1-2-3-2026-11-13/)
+
+Tested with WordPress 7.1 and WooCommerce on 2026-11-13: installed alone on a clean site with no other plugins, then run end to end in a real browser.
+
 == Installation ==
 
 1. Upload the `bluefairy-antispam` folder to `/wp-content/plugins/`
